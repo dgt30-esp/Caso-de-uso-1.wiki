@@ -6,7 +6,6 @@ La conjunto de los atributos del mensaje se encuentra descrita en el mensaje
 	"idcompany":"v16.example.com",
 	"token": "asdfasdfasdfasdf",
 	"actionid": "1",
-	"event_detection_type":1,
 	"detection_time": "2020-02-24 07:17:27",
 	"lon": -3.5 ,
 	"lat": 40.5,
@@ -14,9 +13,7 @@ La conjunto de los atributos del mensaje se encuentra descrita en el mensaje
 	"device_event_type_value": 1,
 	"information_quality": 1,
 	"heading": 100,
-	"station_type": 1,
 	"speed": 0,
-	"ambient_temperature": 25,
 	"lane_position": 1,
 	"use": 1
 }
