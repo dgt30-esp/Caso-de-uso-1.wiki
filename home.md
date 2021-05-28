@@ -12,9 +12,9 @@ siguiente URL (URL base):
 
 Para **publicar** información se dispone una API REST:
 
-- Los detalles generales para realizar una petición:
+###  Identificación en el servicio
 
-> [General · (cmobility30.es)](https://gitlab.cmobility30.es/dgt3.0_esp/general/-/wikis/home)
+Para llevar a cabo las operaciones del API es necesario obtener un token de sesión que caducará de forma aleatoria a lo largo de la misma. La operación de identifiación está descrita en la [siguiente documentación](publicacion/identificacion)
 
 - Los detalles de las tablas maestras y datos que pueden componer el evento:
 
