@@ -2,7 +2,6 @@ La conjunto de los atributos del mensaje se encuentra descrita en el mensaje
 
 ```json
 {
-	"message_ver" : "1.0",
 	"idcompany":"v16.example.com",
 	"token": "asdfasdfasdfasdf",
 	"actionid": "1",
