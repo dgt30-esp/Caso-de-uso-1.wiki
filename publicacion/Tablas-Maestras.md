@@ -5,7 +5,7 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
 
 - Method: GET
 
-- URL: {baseUrl}/masterTables/v1/**getUses**
+- URL: {baseUrl}/api/masterTables/v1/**getUses**
 
 - Devuelve lista de elementos (id, description)
   
@@ -28,7 +28,7 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
 
 - Method: GET
 
-- URL: {baseUrl}/masterTables/v1/**getStationTypes**
+- URL: {baseUrl}/api/masterTables/v1/**getStationTypes**
 
 - Devuelve lista de elementos (id, description)
   
@@ -48,7 +48,7 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
 
 - Method: GET
 
-- URL: {baseUrl}/masterTables/v1/**getLanePositions**
+- URL: {baseUrl}/api/masterTables/v1/**getLanePositions**
 
 - Devuelve lista de elementos (id, description)
   
@@ -69,7 +69,7 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
 
 - Method: GET
 
-- URL: {baseUrl}/masterTables/v1/**getDeviceEventTypes**
+- URL: {baseUrl}/api/masterTables/v1/**getDeviceEventTypes**
 
 - Devuelve lista de elementos (id, description)
 
@@ -90,7 +90,7 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
 
 - Method: GET
 
-- URL: {baseUrl}/masterTables/v1/**getEventDetectionTypes**
+- URL: {baseUrl}/api/masterTables/v1/**getEventDetectionTypes**
 
 - Devuelve lista de elementos (id, description)
   
@@ -111,7 +111,7 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
 
 - Method: GET
 
-- URL: {baseUrl}/masterTables/v1/**getInfos**
+- URL: {baseUrl}/api/masterTables/v1/**getInfos**
 
 - Devuelve lista de elementos (id, description)
   
