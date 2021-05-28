@@ -14,7 +14,6 @@ La conjunto de los atributos del mensaje se encuentra descrita en el mensaje
 	"information_quality": 1,
 	"heading": 100,
 	"speed": 0,
-	"lane_position": 1,
 	"use": 1
 }
 ```
