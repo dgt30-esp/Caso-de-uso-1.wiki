@@ -9,7 +9,7 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
 
 - Devuelve lista de elementos (id, description)
   
-  ```json
+```json
 
 {
   "info_code": "infoid_example",
@@ -22,7 +22,7 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
   ]
 }
 
-  ```
+```
 
 #### Tipos de Estaciones de envío
 
@@ -32,7 +32,7 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
 
 - Devuelve lista de elementos (id, description)
   
-  ```json
+```json
 {
   "info_code": "infoid_example",
   "info_desc": "infodesc_example",
@@ -42,8 +42,7 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
       "description": "example"
     }
   ]
-}
-  ```
+```
 
 #### Tipos de carriles
 
@@ -53,7 +52,7 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
 
 - Devuelve lista de elementos (id, description)
   
-  ```json
+```json
 {
   "info_code": "infoid_example",
   "info_desc": "infodesc_example",
@@ -64,7 +63,7 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
     }
   ]
 }
-  ```
+```
 
 #### Tipos de tipos de dispositivos de eventos 
 
@@ -73,8 +72,8 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
 - URL: {baseUrl}/masterTables/v1/**getDeviceEventTypes**
 
 - Devuelve lista de elementos (id, description)
-  
-  ```json
+
+```json
 {
   "info_code": "infoid_example",
   "info_desc": "infodesc_example",
@@ -85,7 +84,7 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
     }
   ]
 }
-  ```
+```
 
 #### Tipos de tipos de eventos detectados
 
@@ -95,7 +94,7 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
 
 - Devuelve lista de elementos (id, description)
   
-  ```json
+```json
 {
   "info_code": "infoid_example",
   "info_desc": "infodesc_example",
@@ -106,7 +105,7 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
     }
   ]
 }
-  ```
+```
 
 #### Tipos de informaciones
 
@@ -116,7 +115,7 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
 
 - Devuelve lista de elementos (id, description)
   
-  ```json
+```json
 {
   "info_code": "infoid_example",
   "info_desc": "infodesc_example",
