@@ -5,7 +5,7 @@ La conjunto de los atributos del mensaje se encuentra descrita en el mensaje
 	"idcompany":"v16.example.com",
 	"token": "asdfasdfasdfasdf",
 	"actionid": "1",
-	"detection_time": "2020-02-24 07:17:27",
+	"detection_time": "2020-02-24T07:17:27Z",
 	"lon": -3.5 ,
 	"lat": 40.5,
 	"device_event_type": 1,
