@@ -44,26 +44,6 @@ Estos endpoints devuelven la información sobre los tipos de datos que pueden co
   ]
 ```
 
-#### Tipos de carriles
-
-- Method: GET
-
-- URL: {baseUrl}/api/masterTables/v1/**getLanePositions**
-
-- Devuelve lista de elementos (id, description)
-  
-```json
-{
-  "info_code": "infoid_example",
-  "info_desc": "infodesc_example",
-  "data": [
-    {
-      "id": 1,
-      "description": "example"
-    }
-  ]
-}
-```
 
 #### Tipos de tipos de dispositivos de eventos 
 
