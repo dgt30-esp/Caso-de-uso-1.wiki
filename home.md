@@ -6,7 +6,7 @@ Así mismo, las empresas que esten interesadas en consumir esta información pod
 Todas las peticiones que se realicen a la API deben ser enviadas a la
 siguiente URL (URL base):
 
-> https://dgt30v16input-dev.cmobility30.es
+> https://pre.cmobility30.es
 
 ## Publicación
 
