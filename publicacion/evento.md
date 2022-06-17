@@ -1,4 +1,11 @@
-La conjunto de los atributos del mensaje se encuentra descrita en el mensaje
+
+El evento es la parte principal de esta API de ingesta de datos. En este elemento es donde se va a enviar a la plataforma la información del evento generado por cada uno de los dispositivos en tiempo real.
+
+- Method: POST
+
+- URL: {baseUrl}/v1/**postincidence**
+
+- Body:
 
 ```json
 {
