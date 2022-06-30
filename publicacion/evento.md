@@ -15,8 +15,7 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
 	"lat": 40.5,
 	"device_event_type": 1,
 	"device_event_type_value": 1,
-	"information_quality": 1,
-	"speed": 0
+	"information_quality": 1
 }
 ```
 
