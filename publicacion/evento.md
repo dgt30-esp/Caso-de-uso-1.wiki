@@ -29,6 +29,6 @@ detection_time|  Timestamp del instante en el que ocurre el evento, en formato I
 lon | Longitud geográfica del evento en coordenadas WGS84
 Lat | Latitud geográfica del evento en coordenada WGS84
 device_event_type | Tipo de evento con la plataforma 1 – Vehículo detenido
-device_event_type_value | Valor del tipo de evento. 0 – activación; 1 – activado; 2 - desactivación
+device_event_type_value | Valor del tipo de evento. 1 – activación; 2 – activado; 3 - desactivación
 information_quality|  Precisión GPS estimada en metros
 speed|  Velocidad, en nuestro caso 0, ya que el vehículo debe estar en reposo
