@@ -28,7 +28,7 @@ Para llevar a cabo las operaciones del API es necesario obtener un token de sesi
 
 ## Protocolo A
 
-**Confirmación de que el microservicio que recibirá los datagramas UDP de las balizas cuando se utilice la conexión de backup (establecida a través del túnel VPN IPSec hacia la infraestructura de Telefónica) implementará un mecanismo de “acuse de recibo” tal y como se describe en el BOE.**
+**Confirmación de que el microservicio que recibirá los datagramas UDP de las balizas cuando se utilice la conexión de backup implementará un mecanismo de “acuse de recibo” tal y como se describe en el BOE.**
 
 El BOE indica que “El protocolo incluirá un paquete UDP de respuesta (acuse de recibo) por parte del
 operador de telefonía, que el fabricante podrá utilizar e efectos de control de llegada del
