@@ -6,7 +6,7 @@ Así mismo, las empresas que esten interesadas en consumir esta información pod
 Todas las peticiones que se realicen a la API deben ser enviadas a la
 siguiente URL (URL base):
 
-> https://pre.cmobility30.es
+> https://pre.cmobility30.es/v16/
 
 ## Publicación
 
