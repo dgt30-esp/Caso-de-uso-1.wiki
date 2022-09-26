@@ -31,3 +31,22 @@ device_event_type | Tipo de evento con la plataforma 1 – Vehículo detenido
 device_event_type_value | Valor del tipo de evento. 1 – activación; 2 – activado; 3 - desactivación
 information_quality|  Precisión GPS estimada en metros
 
+## Obtención del id de empresa
+
+- Method: GET
+
+- URL: {baseUrl}/v1/**idcompany**
+
+- Body:
+
+```json
+{
+    "info_code": 0,
+    "info_desc": "",
+    "data": [
+        {
+            "idEmpresa": 38
+        }
+    ]
+}
+```
