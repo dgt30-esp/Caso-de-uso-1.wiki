@@ -28,6 +28,11 @@ Para llevar a cabo las operaciones del API es necesario obtener un token de sesi
 
 ## Protocolo A
 
+**¿Dónde puedo obtener el id de empresa para la conexión?**
+
+[Obtención del id de empresa](publicacion/Evento)
+
+
 **Confirmación de que el microservicio que recibirá los datagramas UDP de las balizas cuando se utilice la conexión de backup implementará un mecanismo de “acuse de recibo” tal y como se describe en el BOE.**
 
 El BOE indica que “El protocolo incluirá un paquete UDP de respuesta (acuse de recibo) por parte del
