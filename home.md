@@ -71,3 +71,39 @@ En este caso es 1 – Vehículo detenido. Hemos querido mantener este atributo p
 **Aclarar si la plataforma del fabricante debe implementar una política de reenvíos de mensajes en caso de que la plataforma DGT3.0 deje de prestar servicio temporalmente.**
 
 No se ha contemplado una política de reenvíos al tenerse en la propia plataforma uun política de retención de los mensajes en función de su riesgo.
+
+
+## Guía para las pruebas de protocolos A y B
+
+### *Fase administrativa*
+
+* Solicitar a  soporte@cmobility30.es  y obtener el certificado de conexión del fabricante a la plataforma.
+* Solicitar conectividad vía APN del Operador correspondiente a la plataforma.
+* Solicitar a soporte@cmobility30.es fecha para realizar las pruebas.
+
+### *Fase de pruebas*
+
+En la fecha concertada para las pruebas el proceso será el siguiente:
+
+Protocolo A
+
+* El Operador de telefonía 
+    * Verificará que existe conectividad desde la baliza a probar al APN correspondiente al fabricante.
+    * Enrutará los mensajes procedentes de la baliza hasta la red de la plataforma.
+* El fabricante encenderá la baliza enviando los mensajes descritos en la documentación. Se deberán generar mensajes de los 3 estados especificados.
+* La plataforma comprobará 
+  * Que llegan al servicio de ingesta de mensajes del servicio de respaldo.
+  * Que el formato de la trama corresponde con lo especificado en la documentación. 
+  * Que es posible enviar la trama recibida al servicio de publicación.
+  * Que los mensajes generados son recibidos correctamente en el servicio de recepción de V16 protocolo B.
+  * Que los mensajes sean publicados correctamente en la bandeja de salida.
+
+Protocolo B
+
+* El Operador de telefonía enrutará los mensajes procedentes de la baliza hasta la red del fabricante.
+* El fabricante encenderá la baliza enviando los mensajes descritos en la documentación. Se deberán generar mensajes de los 3 estados especificados.
+* La plataforma comprobará 
+  * Que los mensajes generados son recibidos correctamente en el servicio de recepción de V16 protocolo B. 
+  * Que los mensajes sean publicados correctamente en la bandeja de salida.
+
+
