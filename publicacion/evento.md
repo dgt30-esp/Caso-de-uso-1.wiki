@@ -50,7 +50,7 @@ information_quality|  Precisión GPS estimada en metros
     ]
 }
 ```
-####Requisitos
+#### Requisitos
 
 Con objeto de mantener la calidad de los mensajes se aplicarán los siguientes requisitos al contenido de los mensajes:
 
