@@ -63,4 +63,4 @@ Con objeto de mantener la calidad de los mensajes se aplicarán los siguientes r
 
 - La posición proporcionada por el GPS no debe tener un error mayor a 5 metros
 
-- Se requiere una antigüedad máxima de 30 segundos con respecto a la hora UTC
+- Se aceptaran eventos con una antigüedad máxima de 15 segundos con respecto a la hora UTC, y que no sea un dato a futuro. En caso de no cumplirse, se recibirá un: HTTP Status: **400 Bad Request** Error code: 24 para evento futuro o HTTP Status: **400 Bad Request** Error code: 30 para evento pasado.
