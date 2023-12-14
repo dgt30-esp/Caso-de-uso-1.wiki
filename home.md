@@ -37,7 +37,7 @@ Para llevar a cabo las operaciones del API es necesario obtener un token de sesi
 
 El BOE indica que “El protocolo incluirá un paquete UDP de respuesta (acuse de recibo) por parte del
 operador de telefonía, que el fabricante podrá utilizar e efectos de control de llegada del
-paquete, ya que el protocolo UDP no dispone de esta característica.” Esto salió en algunas reuniones con los Operadores. Desde la plataforma lo que haremos será publicar los mensajes a través de la bandeja de salida.
+paquete, ya que el protocolo UDP no dispone de esta característica.” Esto salió en algunas reuniones con los Operadores. Desde la plataforma lo que haremos será publicar los mensajes.
 
 **Aclarar el significado de los tres tipos de trama (campo “Tipo trama”) del protocolo A y resolver incoherencia entre el BOE y la Wiki para tipo de trama 0 (¿“Inicio de incidencia” o “Reporte de batería”?).**
 
@@ -96,7 +96,7 @@ Protocolo A
   * Que el formato de la trama corresponde con lo especificado en la documentación. 
   * Que es posible enviar la trama recibida al servicio de publicación.
   * Que los mensajes generados son recibidos correctamente en el servicio de recepción de V16 protocolo B.
-  * Que los mensajes sean publicados correctamente en la bandeja de salida.
+  * Que los mensajes sean publicados correctamente.
 
 Protocolo B
 
@@ -104,6 +104,6 @@ Protocolo B
 * El fabricante encenderá la baliza enviando los mensajes descritos en la documentación. Se deberán generar mensajes de los 3 estados especificados.
 * La plataforma comprobará 
   * Que los mensajes generados son recibidos correctamente en el servicio de recepción de V16 protocolo B. 
-  * Que los mensajes sean publicados correctamente en la bandeja de salida.
+  * Que los mensajes sean publicados correctamente.
 
 
