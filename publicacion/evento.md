@@ -21,7 +21,7 @@ El evento es la parte principal de esta API de ingesta de datos. En este element
 
 Atributo| Significado
 |--|--|
-idcompany | Common Name del certificado de cliente
+idcompany | Identificador de la empresa
 actionid | Identificador único del evento anonimizando al dispositivo de origen,desde la activación a la desactivación
 token | Token generado para plataforma cliente durante la autenticación
 detection_time|  Timestamp del instante en el que ocurre el evento, en formato ISO  8601 YYYY-MM-DDTHH:MM:SSZ
