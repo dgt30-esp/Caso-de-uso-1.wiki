@@ -11,15 +11,15 @@ Para **publicar** información se dispone una API REST:
 
 ###  Identificación en el servicio
 
-Para llevar a cabo las operaciones del API es necesario obtener un token de sesión que caducará de forma aleatoria a lo largo de la misma. La operación de identifiación está descrita en la [siguiente documentación](publicacion/identificacion)
+Para llevar a cabo las operaciones del API es necesario obtener un token de sesión que caducará de forma aleatoria a lo largo de la misma. La operación de identifiación está descrita en la [siguiente documentación](https://github.com/dgt30-esp/Caso-de-uso-1/wiki/identificacion)
 
 - Los detalles de las tablas maestras y datos que pueden componer el evento:
 
-> [Tablas Maestras](publicacion/Tablas-Maestras)
+> [Tablas Maestras](https://github.com/dgt30-esp/Caso-de-uso-1/wiki/Tablas-Maestras)
 
 - Información relativa al evento que se debe enviar:
 
-> [Evento](publicacion/Evento)
+> [Evento](https://github.com/dgt30-esp/Caso-de-uso-1/wiki/evento)
 
 # FAQs
 
@@ -27,7 +27,7 @@ Para llevar a cabo las operaciones del API es necesario obtener un token de sesi
 
 **¿Dónde puedo obtener el id de empresa para la conexión?**
 
-[Obtención del id de empresa](publicacion/Evento)
+[Obtención del id de empresa](https://github.com/dgt30-esp/Caso-de-uso-1/wiki/evento)
 
 
 **Confirmación de que el microservicio que recibirá los datagramas UDP de las balizas cuando se utilice la conexión de backup implementará un mecanismo de “acuse de recibo” tal y como se describe en el BOE.**
