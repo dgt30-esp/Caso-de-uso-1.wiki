@@ -94,6 +94,8 @@ Protocolo A
   * Que es posible enviar la trama recibida al servicio de publicación.
   * Que los mensajes generados son recibidos correctamente en el servicio de recepción de V16 protocolo B.
   * Que los mensajes sean publicados correctamente.
+  * Que los eventos tienen una antigüedad máxima de 15 segundos.
+  * Que los eventos no tienen un tiempo futuro.
 
 Protocolo B
 
@@ -102,5 +104,7 @@ Protocolo B
 * La plataforma comprobará 
   * Que los mensajes generados son recibidos correctamente en el servicio de recepción de V16 protocolo B. 
   * Que los mensajes sean publicados correctamente.
+  * Que los eventos tienen una antigüedad máxima de 15 segundos.
+  * Que los eventos no tienen un tiempo futuro.
 
 
