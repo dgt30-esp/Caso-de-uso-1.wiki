@@ -27,7 +27,7 @@ Para llevar a cabo las operaciones del API es necesario obtener un token de sesi
 
 **¿Dónde puedo obtener el id de empresa para la conexión?**
 
-[Obtención del id de empresa](https://github.com/dgt30-esp/Caso-de-uso-1/wiki/evento)
+[Obtención del id de empresa](https://github.com/dgt30-esp/Caso-de-uso-1/wiki/evento#obtenci%C3%B3n-del-id-de-empresa)
 
 
 **Confirmación de que el microservicio que recibirá los datagramas UDP de las balizas cuando se utilice la conexión de backup implementará un mecanismo de “acuse de recibo” tal y como se describe en el BOE.**
